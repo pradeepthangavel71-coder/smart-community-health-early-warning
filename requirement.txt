@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+scikit-learn
+pydeck
+folium
+streamlit-folium
+joblib
+twilio
